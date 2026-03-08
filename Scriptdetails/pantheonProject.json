@@ -1,0 +1,1229 @@
+{
+  "project": "pantheon",
+  "testRoot": "tests",
+  "paths": [
+    "client-portal",
+    "client-portal/clone-project",
+    "client-portal/components",
+    "client-portal/components/new-request",
+    "client-portal/components/notification-contacts",
+    "client-portal/dashboard",
+    "client-portal/headers-and-descriptions",
+    "client-portal/new-project-request",
+    "client-portal/project-list-table",
+    "client-portal/project-list-tiles",
+    "client-portal/project-messages-dialog",
+    "client-portal/project-search-and-filter",
+    "client-portal/project-statuses",
+    "client-portal/support-tests",
+    "relay",
+    "relay/Misc",
+    "relay/Misc/csg-input-kit",
+    "relay/Misc/source-file-manupulation",
+    "relay/Misc/task-input-kit",
+    "relay/Misc/task-output-kit",
+    "relay/components",
+    "relay/components/apply-scope-card",
+    "relay/components/manage-instructions-overlay",
+    "relay/components/project-quote",
+    "relay/components/project-quote/generate-quote-dialog",
+    "relay/components/project-timeline",
+    "relay/components/time-entry-modal",
+    "relay/components/vendor-tasks-card",
+    "relay/dashboard-page",
+    "relay/helper-tests",
+    "relay/login-logout",
+    "relay/managed-tasks",
+    "relay/my-tasks",
+    "relay/my-tasks/filter-tasks",
+    "relay/my-tasks/my-tasks",
+    "relay/my-tasks/tasks-context-tray",
+    "relay/projects-page",
+    "relay/projects-page/billing-menu",
+    "relay/projects-page/create-project",
+    "relay/projects-page/locale-details-card",
+    "relay/projects-page/project-details",
+    "relay/projects-page/project-group",
+    "relay/projects-page/project-phases",
+    "relay/projects-page/project-phases/adjust-project-scope",
+    "relay/projects-page/project-phases/approval-phase",
+    "relay/projects-page/project-phases/approval-phase/need-approval-project",
+    "relay/projects-page/project-phases/approval-phase/pre-approved-project",
+    "relay/projects-page/project-phases/cancel-project",
+    "relay/projects-page/project-phases/cancel-project/project-cancellation",
+    "relay/projects-page/project-phases/cancel-project/task-cancellation",
+    "relay/projects-page/project-phases/confirm-intake-kit-phase",
+    "relay/projects-page/project-phases/confirm-intake-kit-phase/kit-prep-task-sequence",
+    "relay/projects-page/project-phases/delivery-phase",
+    "relay/projects-page/project-phases/intake-phase",
+    "relay/projects-page/project-phases/intake-phase/intake-billingInformation",
+    "relay/projects-page/project-phases/intake-phase/intake-patentInformation",
+    "relay/projects-page/project-phases/planning-phase",
+    "relay/projects-page/project-phases/production-phase",
+    "relay/projects-page/project-phases/production-phase/cancel-project",
+    "relay/projects-page/project-phases/production-phase/delivery-prep",
+    "relay/projects-page/project-phases/production-phase/exception-handling",
+    "relay/projects-page/project-phases/scoping-phase",
+    "relay/projects-page/project-phases/scoping-phase/assign-document-prep-task",
+    "relay/projects-page/project-phases/scoping-phase/document-prep",
+    "relay/projects-page/projects-context-tray",
+    "relay/projects-page/projects-context-tray/project-description",
+    "relay/projects-page/projects-context-tray/project-detail-card",
+    "relay/projects-page/projects-home",
+    "relay/projects-page/search-projects",
+    "relay/relay-options",
+    "talent-portal",
+    "talent-portal/assessments",
+    "talent-portal/campaigns",
+    "talent-portal/campaigns-dashboard",
+    "talent-portal/dispatch-rules",
+    "talent-portal/onboarding-dashboard",
+    "talent-portal/onboarding-sequences",
+    "talent-portal/reonboardings",
+    "talent-portal/resources",
+    "talent-portal/unclaimed-tasks",
+    "talent-portal/vendor-rates",
+    "talent-portal/vendors",
+    "talent-portal/words-to-hours",
+    "work-portal",
+    "work-portal/experiement1",
+    "work-portal/experiementFolder2",
+    "work-portal/login-navigation",
+    "work-portal/offers",
+    "work-portal/profile",
+    "work-portal/task"
+  ],
+  "pathCount": 90,
+  "hierarchy": {
+    "client-portal": {
+      "dirs": [
+        "clone-project",
+        "components",
+        "dashboard",
+        "headers-and-descriptions",
+        "new-project-request",
+        "project-list-table",
+        "project-list-tiles",
+        "project-messages-dialog",
+        "project-search-and-filter",
+        "project-statuses",
+        "support-tests"
+      ],
+      "files": []
+    },
+    "client-portal/clone-project": {
+      "dirs": [],
+      "files": [
+        "C10707-clone-project-no-recentProject.spec.js",
+        "C10708-clone-project-recentProject.spec.js"
+      ]
+    },
+    "client-portal/components": {
+      "dirs": [
+        "new-request",
+        "notification-contacts"
+      ],
+      "files": []
+    },
+    "client-portal/components/new-request": {
+      "dirs": [],
+      "files": [
+        "C2023-newRequest-requestType.spec.js",
+        "C2024-newRequest-deadlineDate.spec.js",
+        "C2025-newRequest-targetLocale-targetCountry-lifeSciences.spec.js",
+        "C2056-newRequest-uploadFiles.spec.js",
+        "C2058-newRequest-locales-sourceLocales.spec.js",
+        "C2060-newReqiest-targetLocale-desiredDueDate.spec.js",
+        "C2061-newRequest-targetLocale-targetCountry-transactional.spec.js",
+        "C2062-newReuqest-targetLocale-billingRefId.spec.js",
+        "C2064-newRequest-countries-targetCountries.spec.js",
+        "C2065-newRequest-targetCountry-desiredDueDate.spec.js",
+        "C2067-newRequest-targetCountry-localeRefId.spec.js",
+        "C2070-newRequest-targetCountry-billingRefId.spec.js",
+        "C2071-newRequest-patentFilingType.spec.js",
+        "C2075-newRequest-summary-projectInstructions.spec.js",
+        "C2076-newRequest-summary-patentDetails.spec.js",
+        "C2077-newRequest-summary-billingDetails.spec.js",
+        "C2078-newRequest-summary-sourceFiles.spec.js",
+        "C2079-newRequest-summary-targetLocales.spec.js",
+        "C2080-newRequest-summary-targetCountries.spec.js",
+        "C2081-newRequest-summary-quoteOptions.spec.js",
+        "C4502-newRequest-deadlineHour.spec.js"
+      ]
+    },
+    "client-portal/components/notification-contacts": {
+      "dirs": [],
+      "files": [
+        "C2165-projectSidebar-notifiContacts-functionality.spec.js"
+      ]
+    },
+    "client-portal/dashboard": {
+      "dirs": [],
+      "files": [
+        "C11968-dashb-elements-layout.spec.js",
+        "C11969-dashb-projects-due-today.spec.js",
+        "C11970-dashb-needs-approval.spec.js",
+        "C11971-dashb-deliverables-available.spec.js",
+        "C11972-dashb-draft-projects.spec.js",
+        "C11973-dashb-new-project.spec.js"
+      ]
+    },
+    "client-portal/headers-and-descriptions": {
+      "dirs": [],
+      "files": [
+        "C2003-in-scoping.spec.js",
+        "C2004-needs-approval.spec.js",
+        "C2005-in-production.spec.js",
+        "C2006-deliverables-available.spec.js"
+      ]
+    },
+    "client-portal/new-project-request": {
+      "dirs": [],
+      "files": [
+        "C10945-new-projectRequest-projectNotes.spec.js",
+        "C1982-new-projectRequest-basicInfo.spec.js",
+        "C1983-new-projectRequest-communication.spec.js",
+        "C1984-new-projectRequest-billingInfo.spec.js",
+        "C1985-new-projectRequest-sourceFiles.spec.js",
+        "C1986-new-projectRequest-locales.spec.js",
+        "C1987-new-projectRequest-summary.spec.js",
+        "C1988-new-projectRequest-patentDetails.spec.js",
+        "C2029-new-projectRequest-leavePage-nevermind.spec.js",
+        "C2030-new-projectRequest-leavePage-leave.spec.js"
+      ]
+    },
+    "client-portal/project-list-table": {
+      "dirs": [],
+      "files": [
+        "C11100-projectList-pantheonDivision.spec.js",
+        "C11102-projectList-pantheonProduct.spec.js",
+        "C1966-projectList-table.spec.js",
+        "C1968-projectList-sorting.spec.js",
+        "C1969-projectList-pagination.spec.js"
+      ]
+    },
+    "client-portal/project-list-tiles": {
+      "dirs": [],
+      "files": [
+        "C11983-projectList-due-today.spec.js",
+        "C11984-projectList-draft-projects.spec.js",
+        "C1960-projectList-elements-layout.spec.js",
+        "C1961-projectList-active-projects.spec.js",
+        "C1962-projectList-need-approval.spec.js",
+        "C1964-projectList-show-all.spec.js",
+        "C5275-projectList-declined-quotes.spec.js"
+      ]
+    },
+    "client-portal/project-messages-dialog": {
+      "dirs": [],
+      "files": [
+        "C8016-project-message-empty.spec.js",
+        "C8017-project-message-existing-messages.spec.js",
+        "C8018-project-message-send.spec.js",
+        "C8020-project-message-attachments.spec.js",
+        "C8022-messages-nav.spec.js",
+        "C8023-project-message-relpy.spec.js"
+      ]
+    },
+    "client-portal/project-search-and-filter": {
+      "dirs": [],
+      "files": [
+        "C1970-search-by-projectName.spec.js",
+        "C1971-search-by-referenceId.spec.js",
+        "C1972-searchProject-differentStatuses.spec.js",
+        "C1973-filter-options.spec.js",
+        "C1974-filter-by-serviceType.spec.js",
+        "C1975-filter-by-status.spec.js",
+        "C1976-filter-by-submission-date.spec.js",
+        "C1981-search-and-filter-project.spec.js",
+        "C4397-filter-by-workgroup.spec.js",
+        "C4406-filter-by-product.spec.js",
+        "C4407-filter-by-division.spec.js",
+        "C7812-filter-by-deadline.spec.js"
+      ]
+    },
+    "client-portal/project-statuses": {
+      "dirs": [],
+      "files": [
+        "C1990-project-phase-scoping.spec.js",
+        "C1991-project-phase-approval.spec.js",
+        "C1992-project-phase-needs-approval.spec.js",
+        "C1993-project-phase-confirmIntakeKit.spec.js",
+        "C1994-project-phase-planning.spec.js",
+        "C1995-project-phase-production.spec.js",
+        "C1997-project-phase-deliverables-available.spec.js"
+      ]
+    },
+    "client-portal/support-tests": {
+      "dirs": [],
+      "files": [
+        "C5466-b-new-projReq-different-workgroup.spec.js"
+      ]
+    },
+    "relay": {
+      "dirs": [
+        "Misc",
+        "components",
+        "dashboard-page",
+        "helper-tests",
+        "login-logout",
+        "managed-tasks",
+        "my-tasks",
+        "projects-page",
+        "relay-options"
+      ],
+      "files": []
+    },
+    "relay/Misc": {
+      "dirs": [
+        "csg-input-kit",
+        "source-file-manupulation",
+        "task-input-kit",
+        "task-output-kit"
+      ],
+      "files": []
+    },
+    "relay/Misc/csg-input-kit": {
+      "dirs": [],
+      "files": [
+        "C178-project-inputKit-section.spec.js",
+        "C179-project-inputKit-selectFile.spec.js",
+        "C180-project-inputKit-listTable.spec.js",
+        "C181-project-inputKit-downloadZip.spec.js",
+        "C182-project-inputKit-download-individualPhysical-file.spec.js",
+        "C183-project-inputKit-renameFile.spec.js",
+        "C185-project-inputKit-removeFile.spec.js",
+        "C489-project-inputKit-open-copy-download.spec.js",
+        "C954-project-inputKit-modifyContentType.spec.js"
+      ]
+    },
+    "relay/Misc/source-file-manupulation": {
+      "dirs": [],
+      "files": [
+        "C150-manage-sourceFiles.spec.js",
+        "C151-C155-upload-addReference-file.spec.js",
+        "C153-sort-the-sourceFile.spec.js",
+        "C154-download-zip-package.spec.js",
+        "C158-inputKit.spec.js",
+        "C159-multipleTargetLocales.spec.js",
+        "C488-fileLink-openCopy.spec.js",
+        "C658-addSourceFile-to-activeTasks.spec.js",
+        "C948-modifyContentType.spec.js"
+      ]
+    },
+    "relay/Misc/task-input-kit": {
+      "dirs": [],
+      "files": [
+        "C186-task-inputKit-section.spec.js",
+        "C187-task-inputKit-uploadFile.spec.js",
+        "C188-task-inputKit-listTable.spec.js",
+        "C189-task-inputKit-downloadZip.spec.js",
+        "C190-task-inputKit-upload-newFiles-Dialog.spec.js",
+        "C191-task-inputKit-download-individualPhysical-file.spec.js",
+        "C192-task-inputKit-renameFile.spec.js",
+        "C194-task-inputKit-removeFile.spec.js",
+        "C490-task-inputKit-open-copy-download.spec.js",
+        "C657-task-inputKit-addInputFile-in-production.spec.js",
+        "C956-task-inputKit-modifyContentType.spec.js"
+      ]
+    },
+    "relay/Misc/task-output-kit": {
+      "dirs": [],
+      "files": [
+        "C195-task-outPutKit-kitSection.spec.js",
+        "C196-task-outPutKit-downloadZip.spec.js",
+        "C197-task-outPutKit-downloadIndividualFile.spec.js",
+        "C198-task-outPutKit-renameFile.spec.js",
+        "C22166-task-outPutKit-fileLink-rename.spec.js",
+        "C491-task-outPutKit-fileLink-openCopy.spec.js"
+      ]
+    },
+    "relay/components": {
+      "dirs": [
+        "apply-scope-card",
+        "manage-instructions-overlay",
+        "project-quote",
+        "project-timeline",
+        "time-entry-modal",
+        "vendor-tasks-card"
+      ],
+      "files": [
+        "C922-projectFile-editInformation.spec.js",
+        "C923-communicationFile-contextMenuOptions.spec.js",
+        "C924-projectFile-contextMenuOptions.spec.js",
+        "C925-removeFile-projectIntake.spec.js"
+      ]
+    },
+    "relay/components/apply-scope-card": {
+      "dirs": [],
+      "files": [
+        "C105-apply-scope-common-elements.spec.js"
+      ]
+    },
+    "relay/components/manage-instructions-overlay": {
+      "dirs": [],
+      "files": [
+        "C116-project-level-task-tiles.spec.js",
+        "C117-vendor-task-icons-for-transactional-project.spec.js",
+        "C119-manage-instruction-overlay.spec.js",
+        "C120-add-edit-instruction-for-project-task.spec.js",
+        "C121-add-edit-instruction-for-production-task.spec.js",
+        "C19683-instructions-of-project-level-task.spec.js"
+      ]
+    },
+    "relay/components/project-quote": {
+      "dirs": [
+        "generate-quote-dialog"
+      ],
+      "files": []
+    },
+    "relay/components/project-quote/generate-quote-dialog": {
+      "dirs": [],
+      "files": [
+        "C1153-generate-quote-by-quote-type.spec.js",
+        "C930-generate-quote-dialog-default-assumptions-and-disclaimers.spec.js"
+      ]
+    },
+    "relay/components/project-timeline": {
+      "dirs": [],
+      "files": [
+        "C1128-timeline-overview.spec.js",
+        "C1136-task-time-left.spec.js",
+        "C1138-production-task-name.spec.js",
+        "C1890-production-task-navigate-through-arrow-keys.spec.js",
+        "C3315-timeline-carousel.spec.js"
+      ]
+    },
+    "relay/components/time-entry-modal": {
+      "dirs": [],
+      "files": [
+        "C3418-valid-time-entry.spec.js"
+      ]
+    },
+    "relay/components/vendor-tasks-card": {
+      "dirs": [],
+      "files": [
+        "C2252-task-card-for-in-progress-task.spec.js"
+      ]
+    },
+    "relay/dashboard-page": {
+      "dirs": [],
+      "files": [
+        "C10785-dashboard-my-open-projects.spec.js",
+        "C10786-dashboard-time-entered-this-week.spec.js",
+        "C12848-dashboard-unclaimed-intake-tasks.spec.js",
+        "C3427-dashboard-element-and-tiles.spec.js",
+        "C3429-dashboard-My-Task.spec.js"
+      ]
+    },
+    "relay/helper-tests": {
+      "dirs": [],
+      "files": [
+        "push-project-approval.spec.js",
+        "push-project-confirm-intake-kit.spec.js",
+        "push-project-create-quote.spec.js",
+        "push-project-intake.spec.js",
+        "push-project-production-direct-offer.spec.js",
+        "push-project-production-open-offer-with-extension-requests.spec.js",
+        "push-project-production-open-offer.spec.js",
+        "push-project-scoping.spec.js"
+      ]
+    },
+    "relay/login-logout": {
+      "dirs": [],
+      "files": [
+        "C2227-time-sheet.spec.js",
+        "C37-login-window.spec.js",
+        "C39-user-logout.spec.js"
+      ]
+    },
+    "relay/managed-tasks": {
+      "dirs": [],
+      "files": [
+        "C4749-managed-tasks-overview-users-have-managed-tasks.spec.js",
+        "C4750-managed-tasks-production-task-statuses.spec.js",
+        "C4751-managed-tasks-vendor-exception-task-offer-rejected.spec.js",
+        "C4753-preset-filter-late-tasks.spec.js",
+        "C4754-preset-filter-rejected-offers.spec.js",
+        "C4755-preset-filter-tasks-needing-assignment.spec.js",
+        "C4756-preset-filter-offers-not-accepted.spec.js",
+        "C4757-preset-filter-approaching-deadlines.spec.js",
+        "C4758-preset-filter-pending-extension-requests.spec.js",
+        "C4759-preset-filter-pending-vendor-exceptions.spec.js",
+        "C4760-managed-tasks-vendor-exception-tasks-quality-incomplete-input-file.spec.js",
+        "C4761-managed-tasks-vendor-exception-tasks-other.spec.js",
+        "C4762-managed-tasks-vendor-exception-tasks-extension-request.spec.js",
+        "C4764-managed-tasks-vendor-exception-tasks-quit-task.spec.js",
+        "C4765-managed-tasks-list-table-columns.spec.js",
+        "C4808-managed-tasks-list-table-task-label.spec.js",
+        "C4809-managed-tasks-list-table-priority.spec.js",
+        "C4810-managed-tasks-list-table-task-type.spec.js",
+        "C4811-managed-tasks-list-table-client.spec.js",
+        "C4812-managed-tasks-list-table-client-reference-id.spec.js",
+        "C4813-managed-tasks-list-table-project.spec.js",
+        "C4814-managed-tasks-list-table-target-locale.spec.js",
+        "C4815-managed-tasks-list-table-primary-pm.spec.js",
+        "C4816-managed-tasks-list-table-project-managers.spec.js",
+        "C4817-managed-tasks-list-table-task-assignee.spec.js",
+        "C4818-managed-tasks-list-table-status.spec.js",
+        "C4819-managed-tasks-list-table-task-due-date.spec.js",
+        "C4820-managed-tasks-list-table-multiple-manually-applied-filters.spec.js",
+        "C4821-managed-tasks-list-table-pagination.spec.js",
+        "C4822-managed-tasks-list-table-view-project.spec.js",
+        "C4823-managed-tasks-list-table-view-task.spec.js",
+        "C4824-managed-tasks-list-table-open-task-card-on-project-page.spec.js",
+        "C5177-managed-tasks-chasing-email-for-unaccepted-tasks-of-direct-offer-no-email-addresses.spec.js",
+        "C5193-claim-client-extension-requests.spec.js",
+        "C5194-claim-vendor-extension-requests.spec.js",
+        "C5195-claim-quality-incomplete-tasks.spec.js"
+      ]
+    },
+    "relay/my-tasks": {
+      "dirs": [
+        "filter-tasks",
+        "my-tasks",
+        "tasks-context-tray"
+      ],
+      "files": []
+    },
+    "relay/my-tasks/filter-tasks": {
+      "dirs": [],
+      "files": [
+        "C10816-current-tasks-filterTasks-by-task-type.spec.js",
+        "C10817-current-tasks-filterTasks-by-status.spec.js",
+        "C10818-current-tasks-filterTasks-by-dueDate.spec.js",
+        "C10819-current-tasks-filterTasks-by-multipleConditions.spec.js",
+        "C10824-available-tasks-filterTasks-by-task-type.spec.js",
+        "C10825-available-tasks-filterTasks-by-dueDate.spec.js",
+        "C10826-available-tasks-filterTasks-by-multipleConditions.spec.js",
+        "C10827-completed-tasks-filterTasks-by-taskType.spec.js",
+        "C10828-completed-tasks-filterTasks-by-dueDate.spec.js",
+        "C10829-completed-tasks-filterTasks-by-multipleConditions.spec.js",
+        "C11198-current-tasks-filterTasks-by-task-label.spec.js",
+        "C11200-available-tasks-filterTasks-by-label.spec.js",
+        "C11201-completed-tasks-filterTasks-by-label.spec.js",
+        "C11202-current-tasks-filterTasks-by-client.spec.js",
+        "C11204-available-tasks-filterTasks-by-client.spec.js",
+        "C11205-completed-tasks-filterTasks-by-client.spec.js",
+        "C11206-current-tasks-filterTasks-by-clientRefId.spec.js",
+        "C11208-available-tasks-filterTasks-by-clientRefId.spec.js",
+        "C11209-completed-tasks-filterTasks-by-clientRefId.spec.js",
+        "C11210-current-tasks-filterTasks-by-Project.spec.js",
+        "C11211-available-tasks-filterTasks-by-Project.spec.js",
+        "C11213-completed-tasks-filterTasks-by-Project.spec.js",
+        "C11214-current-tasks-filterTasks-by-sourceLocale.spec.js",
+        "C11216-available-tasks-filterTasks-by-sourceLocale.spec.js",
+        "C11217-completed-tasks-filterTasks-by-sourceLocale.spec.js",
+        "C11218-current-tasks-filterTasks-by-targetLocale.spec.js",
+        "C11220-available-tasks-filterTasks-by-targetLocale.spec.js",
+        "C11221-completed-tasks-filterTasks-by-targetLocale.spec.js",
+        "C11222-current-tasks-filterTasks-by-projectDeadline.spec.js",
+        "C11224-available-tasks-filterTasks-by-projectDeadline.spec.js",
+        "C11225-completed-tasks-filterTasks-by-projectDeadline.spec.js"
+      ]
+    },
+    "relay/my-tasks/my-tasks": {
+      "dirs": [],
+      "files": [
+        "C10794-tasks-list-table-columns.spec.js",
+        "C10795-tasks-list-table-actions.spec.js",
+        "C10796-tasks-list-table-manage-columns.spec.js",
+        "C2232-tasks-list-table-sorting.spec.js",
+        "C293-tasks-list-table-pagination.spec.js",
+        "C63-my-tasks-overview.spec.js",
+        "C65-my-tasks-current-tasks.spec.js",
+        "C67-my-tasks-completed-tasks.spec.js"
+      ]
+    },
+    "relay/my-tasks/tasks-context-tray": {
+      "dirs": [],
+      "files": [
+        "C201-tasks-details-card.spec.js",
+        "C202-tasks-instructions-card.spec.js",
+        "C5226-projects-details-card.spec.js"
+      ]
+    },
+    "relay/projects-page": {
+      "dirs": [
+        "billing-menu",
+        "create-project",
+        "locale-details-card",
+        "project-details",
+        "project-group",
+        "project-phases",
+        "projects-context-tray",
+        "projects-home",
+        "search-projects"
+      ],
+      "files": []
+    },
+    "relay/projects-page/billing-menu": {
+      "dirs": [],
+      "files": [
+        "C11504-billing-lock-fields-by-po-selection.spec.js",
+        "C11505-billing-billing-page.spec.js",
+        "C11506-billing-locales-billing-information-pagination.spec.js",
+        "C11507-billing-billing-requirement-fields-can-only-be-editable-via-the-billing-tab.spec.js",
+        "C11508-billing-tool-tip-rules-of-the-required-billing-fields.spec.js"
+      ]
+    },
+    "relay/projects-page/create-project": {
+      "dirs": [],
+      "files": [
+        "C10609-create-project-inactive-account-program.spec.js",
+        "C1605-create-project-client-review-required.spec.js",
+        "C1606-create-project-client-review-not-required.spec.js",
+        "C2153-create-project-multiple-programs.spec.js",
+        "C2156-create-project-require-quote.spec.js",
+        "C53-create-project-transactional-project.spec.js",
+        "C54-create-project-patent-project.spec.js",
+        "C57-create-project-no-project-deadline.spec.js"
+      ]
+    },
+    "relay/projects-page/locale-details-card": {
+      "dirs": [],
+      "files": [
+        "C77-Sections.spec.js"
+      ]
+    },
+    "relay/projects-page/project-details": {
+      "dirs": [],
+      "files": [
+        "C58-project-details-call-to-action-panel.spec.js",
+        "C59-project-details-quote-menu.spec.js",
+        "C61-project-details-work-menu.spec.js",
+        "C62-project-details-instructions-menu.spec.js"
+      ]
+    },
+    "relay/projects-page/project-group": {
+      "dirs": [],
+      "files": [
+        "C13344-create-project-group.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases": {
+      "dirs": [
+        "adjust-project-scope",
+        "approval-phase",
+        "cancel-project",
+        "confirm-intake-kit-phase",
+        "delivery-phase",
+        "intake-phase",
+        "planning-phase",
+        "production-phase",
+        "scoping-phase"
+      ],
+      "files": []
+    },
+    "relay/projects-page/project-phases/adjust-project-scope": {
+      "dirs": [],
+      "files": [
+        "C12328-po-balance-become-negative-after-adjust-project-scope.spec.js",
+        "C12334-blanket-po-become-negative-after-adjust-project-scope.spec.js",
+        "C1869-adjust-project-scope-in-delivery-stage.spec.js",
+        "C299-adjust-project-scope-in-confirm-intake-kit-stage.spec.js",
+        "C300-adjust-project-scope-in-planning-stage.spec.js",
+        "C301-adjust-project-scope-in-production-stage.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/approval-phase": {
+      "dirs": [
+        "need-approval-project",
+        "pre-approved-project"
+      ],
+      "files": [
+        "C11881-generate-quote-in-japanese.spec.js",
+        "C8749-client-estimate-of-quote-approval-task.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/approval-phase/need-approval-project": {
+      "dirs": [],
+      "files": [
+        "C12327-po-balance-become-negative-upon-approval.spec.js",
+        "C12331-blanket-po-balance-become-negative-upon-approval.spec.js",
+        "C8742-quote-submission-need-approval-project.spec.js",
+        "C8744-approve-quote-need-approval-project.spec.js",
+        "C8747-reject-quote.spec.js",
+        "C8751-quote-submission-task-status.spec.js",
+        "C8754-approval-task-status.spec.js",
+        "C8755-edit-quote-from-relay.spec.js",
+        "C8768-edit-quote-from-client-portal-client-modify-scope.spec.js",
+        "C8769-edit-quote-from-client-portal-quote-submit.spec.js",
+        "C8806-modify-scope-in-approval-task.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/approval-phase/pre-approved-project": {
+      "dirs": [],
+      "files": [
+        "C8743-quote-submission-pre-approved-project.spec.js",
+        "C8745-approve-quote-pre-approved-project.spec.js",
+        "C8807-approval-task-status.spec.js",
+        "C8808-edit-quote-pre-approval-project.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/cancel-project": {
+      "dirs": [
+        "project-cancellation",
+        "task-cancellation"
+      ],
+      "files": []
+    },
+    "relay/projects-page/project-phases/cancel-project/project-cancellation": {
+      "dirs": [],
+      "files": [
+        "C11231-project-cancellation-task-card.spec.js",
+        "C11232-complete-project-cancellation-with-in-progress-task-cancellation.spec.js",
+        "C11233-invoice-full-amount-select-and-complete.spec.js",
+        "C11234-invoice-partial-amount.spec.js",
+        "C11235-no-invoice.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/cancel-project/task-cancellation": {
+      "dirs": [],
+      "files": [
+        "C11226-task-cancellation-task-card.spec.js",
+        "C11227-pay-vendor-in-full.spec.js",
+        "C11228-partial-payment.spec.js",
+        "C11229-do-not-pay.spec.js",
+        "C11230-task-cancellation-option-saved-on-task-card.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/confirm-intake-kit-phase": {
+      "dirs": [
+        "kit-prep-task-sequence"
+      ],
+      "files": [
+        "C139-confirm-intake-kit-task-status.spec.js",
+        "C140-manage-files.spec.js",
+        "C141-confirm-intake-kit-task-fulfill.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/confirm-intake-kit-phase/kit-prep-task-sequence": {
+      "dirs": [],
+      "files": [
+        "C1425-kit-prep-task-sequence-standard-documents.spec.js",
+        "C1426-kit-prep-task-sequence-life-sciences-standard-documents.spec.js",
+        "C1427-kit-prep-task-sequence-life-sciences-clinical-research-documents.spec.js",
+        "C1428-fulfill-kit-prep-task.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/delivery-phase": {
+      "dirs": [],
+      "files": [
+        "C11627-complete-delivery-task-with-a-task-with-po-toggle-on.spec.js",
+        "C175-delivery-task-status.spec.js",
+        "C177-delivery-task-fulfill.spec.js",
+        "C9989-require-po-for-delivery-turn-off.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/intake-phase": {
+      "dirs": [
+        "intake-billingInformation",
+        "intake-patentInformation"
+      ],
+      "files": [
+        "C1093-intake-workFlow-whatsApp-translation.spec.js",
+        "C11242-intake-serviceLine.spec.js",
+        "C1949-intake-tms-is-disabled.spec.js",
+        "C1950-intake-tmsTemplate.spec.js",
+        "C1951-intake-tms-toggleOff.spec.js",
+        "C2217-intake-contentTypeSearch.spec.js",
+        "C307-intake-instructions.spec.js",
+        "C3350-intake-billingInformation.spec.js",
+        "C69-intake-addCommunicationFile.spec.js",
+        "C78-intake-addFiles.spec.js",
+        "C79-intake-selectLanguages.spec.js",
+        "C80-intake-patentInformation.spec.js",
+        "C807-intake-workFlow-LifeSciences-clinicalResearch.spec.js",
+        "C81-intake-intakeSummary.spec.js",
+        "C820-intake-workFlow-LifeSciences-standardDocuments.spec.js",
+        "C921-intake-lifeSciences-information.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/intake-phase/intake-billingInformation": {
+      "dirs": [],
+      "files": [
+        "C11503-intake-billing-lockFields-byPoSelection.spec.js",
+        "C11940-intake-billing-billingPOs-withCompleteContract.spec.js",
+        "C11941-intake-billing-billingPOs-byNegativePO.spec.js",
+        "C11976-intake-billing-blanketPOs-createProject-fromRelay.spec.js",
+        "C11979-intake-billing-blanketPOs-createRequest-fromClientPortal.spec.js",
+        "C13031-intake-billing-purchaseOrder.spec.js",
+        "C4610-intake-billing-schedule.spec.js",
+        "C4830-intake-billing-availablePrimaryPM.spec.js",
+        "C8006-intake-billing-available-po-so.spec.js",
+        "C8007-intake-billing-available-po-ct.spec.js",
+        "C8008-intake-billing-available-po-active.spec.js",
+        "C8014-intake-billing-changeCurrency-by-poSelection.spec.js",
+        "C8024-intake-billing-changeCompany-by-poSelection.spec.js",
+        "C8025-intake-billing-shipToCustomer-available-shipToCustomer.spec.js",
+        "C8026-intake-billing-changeShipToCustomer-by-poSelection.spec.js",
+        "C8027-intake-billing-billToCustomer-availableBillToCustomers.spec.js",
+        "C8028-intake-billing-billToCustomer-changeBill-toCustomer-byPOSelection.spec.js",
+        "C8029-intake-billing-billingRequester-availableRequesters.spec.js",
+        "C8030-intake-billing-billingRequester-availableRequesters.spec.js",
+        "C8031-intake-billing-shippingAddress-availableShippingAddress.spec.js",
+        "C8032-intake-billing-billingContact-availableBillingContact.spec.js",
+        "C8033-intake-billing-billingContact-availableBillingContact-selectedBillToContact.spec.js",
+        "C8034-intake-billing-multiplePurchaseOrders-listAndSearch.spec.js",
+        "C8035-intake-billing-businessUnit.spec.js",
+        "C8036-intake-billing-bddContact.spec.js",
+        "C8037-intake-billing-bddContactList.spec.js",
+        "C8038-intake-billing-defaultPM.spec.js",
+        "C8039-intake-billing-primaryPM-list.spec.js",
+        "C8464-intake-billing-updateCustomer-PoModal.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/intake-phase/intake-patentInformation": {
+      "dirs": [],
+      "files": [
+        "C11456-intake-patent-unitaryPct-patentInformation.spec.js",
+        "C12871-intake-patent-epApplication-epnumber-from-epoWebsite.spec.js",
+        "C12873-intake-patent-epApplication-epnumber-from-epoWebsite.spec.js",
+        "C13179-intake-patent-pctApplication-number-from-wipoDb.spec.js",
+        "C5480-intake-patent-patentInformation-availableFields.spec.js",
+        "C5481-intake-patent-patentApplicationNumber-correctFormat.spec.js",
+        "C5482-intake-patent-patentApplication-title-applicant.spec.js",
+        "C5483-intake-patent-pct-multipleApplicant.spec.js",
+        "C5484-intake-patent-pctApplication-noPriorityDate.spec.js",
+        "C5485-intake-patent-PctApplication-nonExistentNumber.spec.js",
+        "C5489-intake-patent-pctApplication-sourceCountry.spec.js",
+        "C5491-intake-patent-pctApplication-targetCountry.spec.js",
+        "C5492-intake-patent-ep-patentInformation.spec.js",
+        "C5493-intake-patent-ep-patentInformation-source-targetCountry.spec.js",
+        "C5494-intake-patent-patentInformation-directApplication.spec.js",
+        "C5495-intake-patent-direct-patentInformation-source-targetCountry.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/planning-phase": {
+      "dirs": [],
+      "files": [
+        "C145-planning-task-status.spec.js",
+        "C146-manage-workflow.spec.js",
+        "C147-manage-vendor-task.spec.js",
+        "C148-manage-work-files.spec.js",
+        "C149-manage-vendor-task-instructions.spec.js",
+        "C156-planning-task-fulfill.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/production-phase": {
+      "dirs": [
+        "cancel-project",
+        "delivery-prep",
+        "exception-handling"
+      ],
+      "files": [
+        "C12329-PO-balance-becomes-negative-when-a-PO-is-added-after-approval.spec.js",
+        "C12333-blanket-po-added-after-approval.spec.js",
+        "C160-production-task-status.spec.js",
+        "C161-manage-work-files.spec.js",
+        "C162-manage-vendor-task.spec.js",
+        "C163-add-target-locale.spec.js",
+        "C4940-adding-instructions-from-production-task-card.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/production-phase/cancel-project": {
+      "dirs": [],
+      "files": [
+        "C10887-project-cancellation-invoice-partial-amount.spec.js",
+        "C10888-project-cancellation-no-invoice.spec.js",
+        "C10890-project-cancellation-project-invoice-full-amount.spec.js",
+        "C10891-project-cancellation-project-cancel-final-instructions.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/production-phase/delivery-prep": {
+      "dirs": [],
+      "files": [
+        "C172-delivery-prep-task-status.spec.js",
+        "C173-manage-deliveriables.spec.js",
+        "C174-delivery-prep-task-fulfill.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/production-phase/exception-handling": {
+      "dirs": [],
+      "files": [
+        "C1564-vendor-alert-quit-task-reason.spec.js",
+        "C168-decline-offer-for-schedule-reason.spec.js",
+        "C169-decline-offer-for-other-reason.spec.js",
+        "C170-vendor-alert-quality-incomplete-input-files.spec.js",
+        "C171-vendor-alert-other-reason.spec.js",
+        "C926-vendor-alert-extension-request-of-other-program.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/scoping-phase": {
+      "dirs": [
+        "assign-document-prep-task",
+        "document-prep"
+      ],
+      "files": [
+        "C11876-scoping-no-service-line.spec.js",
+        "C133-scoping-task-status.spec.js",
+        "C134-scoping-file.spec.js",
+        "C135-scoping-task-fulfill.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/scoping-phase/assign-document-prep-task": {
+      "dirs": [],
+      "files": [
+        "C10456-edit-task-start-end-date-for-document-prep.spec.js",
+        "C10457-add-review-instructions.spec.js",
+        "C10464-assignments-tab.spec.js"
+      ]
+    },
+    "relay/projects-page/project-phases/scoping-phase/document-prep": {
+      "dirs": [],
+      "files": [
+        "C9991-claim-document-prep.spec.js",
+        "C9992-update-document-prep-task.spec.js",
+        "C9993-add-files-to-document-prep.spec.js",
+        "C9994-manage-files-on-document-prep.spec.js",
+        "C9995-submit-document-prep-task.spec.js"
+      ]
+    },
+    "relay/projects-page/projects-context-tray": {
+      "dirs": [
+        "project-description",
+        "project-detail-card"
+      ],
+      "files": [
+        "C76-view-project-option.spec.js"
+      ]
+    },
+    "relay/projects-page/projects-context-tray/project-description": {
+      "dirs": [],
+      "files": [
+        "C74-project-description-add-delete-projectNote.spec.js",
+        "C8479-project-description-commonFields.spec.js",
+        "C8481-project-description-certification.spec.js",
+        "C8482-project-description-locale-pairs.spec.js",
+        "C8598-project-description-multiple-locale-pairs.spec.js",
+        "C8602-project-description-client-po-link.spec.js",
+        "C8825-project-description-quote-location-preapproved.spec.js",
+        "C8825-project-description-quote-location.spec.js"
+      ]
+    },
+    "relay/projects-page/projects-context-tray/project-detail-card": {
+      "dirs": [],
+      "files": [
+        "C1879-operations-contact-auto-specify.spec.js",
+        "C1880-operations-contact-manual-specify.spec.js",
+        "C2169-client-contacts-notification-contacts.spec.js",
+        "C294-add-edit-contact.spec.js",
+        "C5366-view-client-workgroup.spec.js",
+        "C72-add-edit-requester.spec.js",
+        "C73-view-bdd.spec.js",
+        "C75-download-project-asset.spec.js",
+        "C972-add-edit-billing-contact.spec.js",
+        "C975-open-file-link.spec.js"
+      ]
+    },
+    "relay/projects-page/projects-home": {
+      "dirs": [],
+      "files": [
+        "C21-projects-home-tabs.spec.js",
+        "C22-projects-home-list-columns.spec.js",
+        "C23-projects-home-pagination.spec.js",
+        "C25-projects-home-project-selection.spec.js"
+      ]
+    },
+    "relay/projects-page/search-projects": {
+      "dirs": [],
+      "files": [
+        "C1528-search-projects-by-client.spec.js",
+        "C304-search-projects-by-client-reference-id.spec.js",
+        "C49-projects-search-box.spec.js",
+        "C50-search-projects-by-project-name.spec.js",
+        "C52-search-projects-by-status.spec.js"
+      ]
+    },
+    "relay/relay-options": {
+      "dirs": [],
+      "files": [
+        "C10776-report-an-issue.spec.js",
+        "C10777-knowledge-center.spec.js",
+        "C10779-settings-theme-usesystemsetting.spec.js",
+        "C10782-settings-enablehotkeys.spec.js"
+      ]
+    },
+    "talent-portal": {
+      "dirs": [
+        "assessments",
+        "campaigns",
+        "campaigns-dashboard",
+        "dispatch-rules",
+        "onboarding-dashboard",
+        "onboarding-sequences",
+        "reonboardings",
+        "resources",
+        "unclaimed-tasks",
+        "vendor-rates",
+        "vendors",
+        "words-to-hours"
+      ],
+      "files": []
+    },
+    "talent-portal/assessments": {
+      "dirs": [],
+      "files": [
+        "C10385-assessments-filtering.spec.js"
+      ]
+    },
+    "talent-portal/campaigns": {
+      "dirs": [],
+      "files": [
+        "C11563-campaigns-filtering.spec.js",
+        "C11572-campaigns-task-filtering.spec.js"
+      ]
+    },
+    "talent-portal/campaigns-dashboard": {
+      "dirs": [],
+      "files": [
+        "C11545-campaigns-dashb-sorting.spec.js",
+        "C11546-campaigns-dashb-filtering.spec.js"
+      ]
+    },
+    "talent-portal/dispatch-rules": {
+      "dirs": [],
+      "files": [
+        "C5474-dispatch-sorting.spec.js",
+        "C7948-dispatch-filtering.spec.js"
+      ]
+    },
+    "talent-portal/onboarding-dashboard": {
+      "dirs": [],
+      "files": [
+        "C1060-onb-dashb-default-tab.spec.js",
+        "C7956-onb-dashb-assigned-tasks-list.spec.js",
+        "C7965-onb-dashb-current-tasks-list.spec.js",
+        "C7966-onb-dashb-tasks-history-list.spec.js",
+        "C7971-onb-dashb-assigned-tasks-sorting.spec.js",
+        "C7973-onb-dashb-assigned-tasks-manage_column.spec.js",
+        "C7974-onb-dashb-assigned-tasks-pagination.spec.js",
+        "C7975-onb-dashb-current-tasks-sorting.spec.js",
+        "C7977-onb-dashb-current-tasks-manage_columns.spec.js",
+        "C7978-onb-dashb-current-tasks-pagination.spec.js",
+        "C7979-onb-dashb-tasks-history-sorting.spec.js",
+        "C7981-onb-dashb-tasks-history-manage_columns.spec.js",
+        "C7982-onb-dashb-tasks-history-pagination.spec.js",
+        "C7992-onb-dashb-unassign-task-On-right-context-panel.spec.js",
+        "C8658-onb-dashb-show-all-tasks-list.spec.js",
+        "C8659-onb-dashb-show-all-tasks-Sorting.spec.js",
+        "C8660-onb-dashb-show-all-task-filtering.spec.js",
+        "C8662-onb-dashb-show-all-tasks-manage_column.spec.js",
+        "C8663-onb-dashb-showalltasks-pagination.spec.js",
+        "C8720-onb-dashb-task-ready-to-start-tasks-list.spec.js",
+        "C8721-onb-dashb-tasks-ready-to-start-sorting.spec.js",
+        "C8723-onb-dashb-tasks-ready-to-start-manage_column.spec.js",
+        "C8724-onb-dashb-Task-ready-to-start-tasks-pagination.spec.js",
+        "C8725-onb-dashb.spec.js",
+        "C8727-onb-dashb-tasks-in-progress-tasks-list.spec.js",
+        "C8728-onb-dashb-tasks-in-progress-tasks-sorting.spec.js",
+        "C8730-onb-dashb-tasks-in-progress-tasks-manage_column.spec.js",
+        "C8731-onb-dashb-Task-in-progress-tasks-pagination.spec.js",
+        "C8737-onb-dashb-vendor-onboarding-tasks-list.spec.js",
+        "C8738-onb-dashb-vendor-onboarding-tasks-sorting.spec.js",
+        "C8740-onb-dashb-vendor-onboarding-tasks-manage_column.spec.js",
+        "C8741-onb-dashb-vendor-onboarding-tasks-pagination.spec.js"
+      ]
+    },
+    "talent-portal/onboarding-sequences": {
+      "dirs": [],
+      "files": [
+        "C9113-onb-seq-sorting.spec.js",
+        "C9114-onb-seq-filtering.spec.js",
+        "C9162-onb-seq-task-filtering.spec.js"
+      ]
+    },
+    "talent-portal/reonboardings": {
+      "dirs": [],
+      "files": [
+        "C17312-reonboardings-filtering.spec.js"
+      ]
+    },
+    "talent-portal/resources": {
+      "dirs": [],
+      "files": [
+        "C1056-resources-sorting-one.spec.js",
+        "C1056-resources-sorting-two.spec.js",
+        "C1057-resources-filtering-five.spec.js",
+        "C1057-resources-filtering-one.spec.js",
+        "C1057-resources-filtering-three.spec.js",
+        "C1057-resources-filtering-two.spec.js",
+        "C1057-sesources-filtering-four.spec.js"
+      ]
+    },
+    "talent-portal/unclaimed-tasks": {
+      "dirs": [],
+      "files": [
+        "C7951-unclaimed-tasks-filtering.spec.js",
+        "C7968-unclaimed-tasks-sorting.spec.js"
+      ]
+    },
+    "talent-portal/vendor-rates": {
+      "dirs": [],
+      "files": [
+        "C1073-vendor-rates-sorting.spec.js",
+        "C1100-vendor-rates-filtering.spec.js"
+      ]
+    },
+    "talent-portal/vendors": {
+      "dirs": [],
+      "files": [
+        "C1035-vendors-sorting.spec.js",
+        "C1036-vendors-filtering.spec.js",
+        "C1071-vendors-pagination.spec.js"
+      ]
+    },
+    "talent-portal/words-to-hours": {
+      "dirs": [],
+      "files": [
+        "C13269-wto-filtering.spec.js"
+      ]
+    },
+    "work-portal": {
+      "dirs": [
+        "experiement1",
+        "experiementFolder2",
+        "login-navigation",
+        "offers",
+        "profile",
+        "task"
+      ],
+      "files": []
+    },
+    "work-portal/experiement1": {
+      "dirs": [],
+      "files": [
+        "C3066-WorkPortal-login-dashboardverification.spec.js",
+        "C7-WorkPortal-login-logout-okta.spec.js"
+      ]
+    },
+    "work-portal/experiementFolder2": {
+      "dirs": [],
+      "files": [
+        "C837-WorkPortal-login-worker-teamMember.spec.js"
+      ]
+    },
+    "work-portal/login-navigation": {
+      "dirs": [],
+      "files": [
+        "C1021-WorkPortal-Dashboard-PartnerProjectManager.spec.js",
+        "C275-WorkPortal-Context-Menu-Support.spec.js",
+        "C2944-WorkPortal-LoginPermission-VendorAdministrator.spec.js",
+        "C2945-WorkPortal-LogInAsPartnerProjectManager.spec.js",
+        "C2946-WorkPortal-Context-Menu-User-Info.spec.js",
+        "C3066-WorkPortal-login-dashboardverification.spec.js",
+        "C4048-WorkPortal-chatItem.spec.js",
+        "C4442-WorkPortal-ImpersonateUser-Access.spec.js",
+        "C4444-WorkPortal-ImpersonateUser-WithUserId.spec.js",
+        "C4445-WorkPortal-ImpersonateUser-FullFillTask.spec.js",
+        "C7-WorkPortal-login-logout-okta.spec.js",
+        "C837-WorkPortal-login-worker-teamMember.spec.js"
+      ]
+    },
+    "work-portal/offers": {
+      "dirs": [],
+      "files": [
+        "C10-offers-MyOffers-Sorting.spec.js",
+        "C10493-offers-OfferDetails-MyOffers-DocumentPrep.spec.js",
+        "C1075-offerListPage-right-menu.spec.js",
+        "C1076-openofferListPage-right-menu.spec.js",
+        "C1077-offers-Details-MyOffers.spec.js",
+        "C11-offers-OpenOffers-Sorting.spec.js",
+        "C1111-quality_input_incomplete-file.spec.js",
+        "C1112-quality_input_incomplete-file-other.spec.js",
+        "C11870-offers-Sorting-Saved.spec.js",
+        "C11871-offers-ManageColumn-Saved.spec.js",
+        "C16-WorkPortal-AcceptOffer-MyOffers.spec.js",
+        "C17-declineOffer-reason-schedule.spec.js",
+        "C2164-a-WorkPortal-Offers-OpenAndMyOfferDateFormatverify.spec.js",
+        "C2164-b-WorkPortal-Offers-TeamMateAndOpenOfferDateFormatVerify.spec.js",
+        "C28-declineOffer-reason-capacity.spec.js",
+        "C29-declineOffer-reason-other.spec.js",
+        "C2955-WorkPortal-offers-TotalAmountNotDisplay.spec.js",
+        "C2956-WorkPortal-Offers-MyTeamMate-TotalAmountDisplayGreater.spec.js",
+        "C30-declineOffer-reason-specialtymismatch.spec.js",
+        "C3067-declineOffer-no-reason.spec.js",
+        "C3068-declineOffer-reason-multipleoption.spec.js",
+        "C3255-WorkPortal-UploadFilesSection-Visibility.spec.js",
+        "C3266-WorkPortal-Offers-managecolumn.spec.js",
+        "C3268-offers-OpenOffer-CopyEditTask-OfferDetails-Instructions.spec.js",
+        "C416-WorkPortal-Offers-Filter-and-Search.spec.js",
+        "C4731-WorkPortal-Newcolumn-Company.spec.js",
+        "C5202-WorkPortal-OpenOffer-header-verification.spec.js",
+        "C638-WorkPortal-Bulkacceptoffer.spec.js",
+        "C7919-WorkPortal-Offers-MyTeamMate.spec.js",
+        "C7920-WorkPortal-Offers-MyTeamMateSort.spec.js",
+        "C7921-WorkPortal-Offers-MyTeamMate-Detail_Page.spec.js",
+        "C7922-WorkPortal-Offers-MyTeamMate-AcceptMyself.spec.js",
+        "C7928-WorkPortal-Offers-Filter-and-Search.spec.js",
+        "C8509-WorkPortal-offers-Newcolumn-Total.spec.js"
+      ]
+    },
+    "work-portal/profile": {
+      "dirs": [],
+      "files": [
+        "C10488-WorkPortal-Admin-Access-Assessments.spec.js",
+        "C1934-WorkPortal-Admin-Access.spec.js",
+        "C1935-WorkPortal-Admin-ActiveMembers.spec.js",
+        "C1936-WorkPortal-Admin-PendigInvites.spec.js",
+        "C1939-WorkPortal-Admin-PendigInvites-ExistingEmail.spec.js",
+        "C1945-WorkPortal-Admin-ActiveMembers-Sort.spec.js",
+        "C1946-WorkPortal-Admin-ActiveMembers-Search.spec.js",
+        "C1947-WorkPortal-Admin-PendigInvites-Sort.spec.js",
+        "C1948-WorkPortal-Admin-PendigInvites-Search.spec.js",
+        "C2164-e-WorkPortal-Admin-DateFormatVerification-Document.spec.js",
+        "C3253-WorkPortal-Admin-PurchaseOrder.spec.js",
+        "C5280-WorkPortal-Admin-MyProfile-Access.spec.js",
+        "C5284-WorkPortal-Admin-My Profile-TimeZone.spec.js",
+        "C5293-WorkPortal-Admin-Profile-Deactivated-Members.spec.js",
+        "C5295-WorkPortal-Admin-All-Memberslist.spec.js",
+        "C5298-WorkPortal-Admin-Active-Deactive-Members.spec.js",
+        "C5300-WorkPortal-Admin-MyProfile-Browsers-and-os.spec.js",
+        "C5338-WorkPortal-Admin-My Profile-Visibility.spec.js",
+        "C9897-WorkPortal-Admin-Skills.spec.js",
+        "C9898-WorkPortal-Admin-Skills-Validatedskills.spec.js",
+        "C9900-WorkPortal-Admin-Rates-Access.spec.js",
+        "C9901-WorkPortal-Admin-Rates-Validated-rates.spec.js"
+      ]
+    },
+    "work-portal/task": {
+      "dirs": [],
+      "files": [
+        "C1079-WorkPortal-task-page-Assignments-List Page.spec.js",
+        "C1080-WorkPortal-task-page-Current-List Page.spec.js",
+        "C1081-WorkPortal-task-page-HistoryTasks-List Page.spec.js",
+        "C1083-WorkPortal-task-Ready_to_start.spec.js",
+        "C1084-WorkPortal-task-page-Inprogress-TaskStatus.spec.js",
+        "C1085-WorkPortal-task-page-Task-Detail-Complete-Page.spec.js",
+        "C1088-WorkPortal-task-page-Pagination.spec.js",
+        "C1102-WorkPortal-task-page-Assignments-Sorting.spec.js",
+        "C1116-WorkPortal-task-page-projectassistance_Quality-incomplete.spec.js",
+        "C1117-WorkPortal-task-page-projectassistance_other.spec.js",
+        "C1118-WorkPortal-task-page-projectassistance_ExtensionRequest.spec.js",
+        "C12-WorkPortal-task-page-Current-Sorting.spec.js",
+        "C1891-WorkPortal-task-page-projectassistance_QuitTask.spec.js",
+        "C2164-c-WorkPortal-task-Assignments-Current-History-DateFormatVerify.spec.js",
+        "C2164-d-WorkPortal-task-PendingExtensionRequests-DateFormatVerify.spec.js",
+        "C2216-WorkPortal-task-page-TimeEnteryDialogBox-ValidationSubmitTask.spec.js",
+        "C3065-WorkPortal-task-page-TimeEnteryDialogBox-InvalidEnteryValidation.spec.js",
+        "C32-WorkPortal-task-page-projectassistance.spec.js",
+        "C3245-WorkPortal-task-page-Upload-DeleteFiles.spec.js",
+        "C3252-WorkPortal-task-page-HistoryTasks-MessageVerification.spec.js",
+        "C3257-WorkPortal-task-page-URL-EnterDelete.spec.js",
+        "C3265-WorkPortal-task-page-manageColumn.spec.js",
+        "C3269-WorkPortal-task-with-Instructions.spec.js",
+        "C36-WorkPortal-task-page-submitTask.spec.js",
+        "C417-WorkPortal-task-Filter-and-Search.spec.js",
+        "C4365-WorkPortal-task-page-History-Sorting.spec.js",
+        "C4732-WorkPortal-task-page-newColumnCompany.spec.js",
+        "C5365-WorkPortal-task-Filter-and-Search.spec.js",
+        "C7885-WorkPortal-task-SubmitWorkSection-Visibility.spec.js",
+        "C7930-WorkPortal-task-Filter-and-Search-History-Assignments.spec.js",
+        "C8509-WorkPortal-task-Newcolumn-Total.spec.js",
+        "C9905-WorkPortal-task-page-PendingStatus-ListPage.spec.js",
+        "C9990-WorkPortal-task-page-PendingStatusSorting.spec.js"
+      ]
+    }
+  }
+}

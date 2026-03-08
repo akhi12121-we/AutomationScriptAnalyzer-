@@ -1,0 +1,5 @@
+relay/projects-page/locale-details-card
+relay/projects-page/project-phases/production-phase
+relay/projects-page/project-phases/production-phase/cancel-project
+relay/projects-page/project-phases/production-phase/delivery-prep
+relay/projects-page/project-phases/production-phase/exception-handling

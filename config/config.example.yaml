@@ -1,0 +1,26 @@
+# Example configuration - copy to config.yaml or config.local.yaml
+
+# Jira base URL and optional email domain (username-only input becomes user@email_domain)
+jira:
+  url: "https://welocalizedev.atlassian.net"
+  email_domain: "welocalize.com"
+
+repository:
+  path: "/Users/akhilesh.gairola/Desktop/AutomationRepo/pantheon-regression-playwright/tests"
+  remote_url: "https://github.com/org/my-test-repo.git"
+  default_branch: "main"
+
+paths:
+  test_root: "tests"
+  scriptdetails_dir: "Scriptdetails"
+  pantheon_project_file: "pantheonProject.json"
+  selected_folders_file: "selected_folders.txt"
+  finalize_test_folders_dir: "FinalizeTestFolders"
+
+pantheon:
+  project_file: "pantheonProject.json"
+
+github_workflow:
+  workflow_id: "run-regression.yml"
+  ref: "main"
+  repo: ""  # owner/repo for gh --repo (optional)

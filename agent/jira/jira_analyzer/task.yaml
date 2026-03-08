@@ -1,0 +1,30 @@
+# Jira Analyser Task - config/metadata
+# Primary definition is in task.py
+
+description: >
+  Analyse Jira ticket description. Extract ticket number and module/component keywords.
+  Use pantheon_match_folders to get matching folder paths. Output folder paths only.
+  If vague or missing info, set needs_clarification and list available_portals.
+
+guidance: |
+  Portal names come from pantheonProject.json (top-level folder paths). Use pantheon_list_portals to
+  get the current list — do not hardcode portal names.
+  Suggest portal name(s) based on the ticket heading and description (e.g. when a portal from
+  pantheon appears there, suggest that portal). Always list available_portals and allow the user to
+  select a different portal or additional portals if they want — do not lock them to only the
+  suggested portal(s).
+  First check the ticket heading and description: if a portal name from pantheon appears there,
+  suggest that portal. If no portal is found in the heading or description, then the ticket may
+  apply to any portal. In that case do NOT assume a single portal: set needs_clarification and list
+  all available_portals (from pantheon_list_portals) so the user can select the appropriate
+  portal(s). When deciding "could be any portal", consider whether the ticket is about generic
+  improvements (examples: query handling, replica/database access, performance, stability,
+  fallback/failover, monitoring, secure access, read-only modes, production logic, traffic
+  redirect/reroute). Use pantheon data for portal names; keywords are only illustrative. Only
+  suggest restricting to a specific portal when the ticket explicitly mentions one that exists in
+  pantheonProject.json — and even then, still allow the user to select other portal(s) if they want.
+
+expected_output: >
+  Structured output: ticket_number, modules, matching_folders, available_portals,
+  needs_clarification, clarification_message.
+output_pydantic: JiraAnalyzerOutput

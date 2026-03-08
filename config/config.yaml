@@ -1,0 +1,40 @@
+# Jira Automation Crew - Configuration
+# Copy to config.local.yaml and override for local/env-specific values
+
+# Jira base URL for fetching ticket by key (used when you paste ticket key or URL)
+jira:
+  url: "https://welocalizedev.atlassian.net"
+  email_domain: "welocalize.com"
+
+repository:
+  # Path to the target repository — use your actual path (e.g. .../pantheon-regression-playwright or .../pantheon-regression-playwright/tests)
+  path: "/Users/akhilesh.gairola/Desktop/AutomationRepo/pantheon-regression-playwright/tests"
+  # Remote URL (used for pull; optional if path is already a git clone)
+  remote_url: ""
+  default_branch: "main"
+
+# Paths
+paths:
+  # Target repo: directory containing test folders (e.g. tests/, e2e/, spec/)
+  test_root: "tests"
+  # Scriptdetails: folder in this project where pantheonProject.json is stored (one-time generate)
+  scriptdetails_dir: "Scriptdetails"
+  pantheon_project_file: "pantheonProject.json"
+  # Selected folders dump (folders only, no test scripts)
+  selected_folders_file: "selected_folders.txt"
+  # Folder where finalized test folders are saved (created in project root)
+  finalize_test_folders_dir: "FinalizeTestFolders"
+
+# Pantheon / Jira analyser (loads from Scriptdetails/pantheonProject.json)
+pantheon:
+  project_file: "pantheonProject.json"
+
+# GitHub Actions workflow integration (trigger from UI button)
+github_workflow:
+  workflow_url: "https://github.com/welocalize/pantheon-regression-playwright/actions/workflows/run-tests-by-folder-cli-agent.yml"
+  workflow_id: "run-regression.yml"
+  ref: "main"
+  repo: "welocalize/pantheon-regression-playwright"
+
+# LLM / CrewAI (optional overrides via env)
+# OPENAI_API_KEY, etc. are read from environment
